@@ -11,8 +11,26 @@
     </image>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 29 Jan 2025 21:35:26 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 25 May 2026 23:25:00 +0800</lastBuildDate>
     <atom:link href="https://chenry-me.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>小站大事记</title>
+      <link>https://chenry-me.github.io/little-site-big-news/</link>
+      <pubDate>Mon, 25 May 2026 23:25:00 +0800</pubDate>
+      <guid>https://chenry-me.github.io/little-site-big-news/</guid>
+      <description>&lt;h2 id=&#34;时间轴&#34;&gt;时间轴&lt;/h2&gt;
+&lt;h3 id=&#34;2021&#34;&gt;2021&lt;/h3&gt;
+&lt;h4 id=&#34;12-11&#34;&gt;12-11&lt;/h4&gt;
+&lt;p&gt;获得 DigitalOcean 的学生优惠，初次使用服务器。&lt;/p&gt;
+&lt;h4 id=&#34;12-21&#34;&gt;12-21&lt;/h4&gt;
+&lt;p&gt;获得并启用 chenry.me 域名。&lt;/p&gt;
+&lt;h4 id=&#34;12-27&#34;&gt;12-27&lt;/h4&gt;
+&lt;p&gt;考虑国内访问速度，购入阿里云轻量服务器主机。事实证明买小了。&lt;/p&gt;
+&lt;h3 id=&#34;2022&#34;&gt;2022&lt;/h3&gt;
+&lt;h4 id=&#34;03-14&#34;&gt;03-14&lt;/h4&gt;
+&lt;p&gt;经过长时间对线，获得 Azure 学生包，计划转向 Azure。
+Azure 服务器计划托管国外站点。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>如何零成本对邮件进行签名和加密——Mailserver 进阶篇</title>
       <link>https://chenry-me.github.io/posts/how-to-sign-and-encrypt-emails-for-free-mailserver-advanced/</link>
@@ -59,7 +77,7 @@
       <link>https://chenry-me.github.io/posts/first-post/</link>
       <pubDate>Sun, 02 Jan 2022 22:08:57 +0800</pubDate>
       <guid>https://chenry-me.github.io/posts/first-post/</guid>
-      <description>&lt;p&gt;hello, world.&lt;/p&gt;</description>
+      <description>&lt;p&gt;GREETINGS, MORTAL.&lt;/p&gt;</description>
     </item>
     <item>
       <title>关于</title>
@@ -70,24 +88,6 @@
 &lt;p&gt;我是西南财经大学的一个普通学生，毕业了，在银行做技术。&lt;/p&gt;
 &lt;p&gt;搭建这个博客主要是为了好玩。&lt;/p&gt;
 &lt;p&gt;感谢你的驻足。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>小站大事记</title>
-      <link>https://chenry-me.github.io/little-site-big-news/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://chenry-me.github.io/little-site-big-news/</guid>
-      <description>&lt;h2 id=&#34;时间轴&#34;&gt;时间轴&lt;/h2&gt;
-&lt;h3 id=&#34;2021&#34;&gt;2021&lt;/h3&gt;
-&lt;h4 id=&#34;12-11&#34;&gt;12-11&lt;/h4&gt;
-&lt;p&gt;获得 DigitalOcean 的学生优惠，初次使用服务器。&lt;/p&gt;
-&lt;h4 id=&#34;12-21&#34;&gt;12-21&lt;/h4&gt;
-&lt;p&gt;获得并启用 chenry.me 域名。&lt;/p&gt;
-&lt;h4 id=&#34;12-27&#34;&gt;12-27&lt;/h4&gt;
-&lt;p&gt;考虑国内访问速度，购入阿里云轻量服务器主机。事实证明买小了。&lt;/p&gt;
-&lt;h3 id=&#34;2022&#34;&gt;2022&lt;/h3&gt;
-&lt;h4 id=&#34;03-14&#34;&gt;03-14&lt;/h4&gt;
-&lt;p&gt;经过长时间对线，获得 Azure 学生包，计划转向 Azure。
-Azure 服务器计划托管国外站点。&lt;/p&gt;</description>
     </item>
     <item>
       <title>联系</title>
